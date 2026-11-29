@@ -14,4 +14,4 @@ That works for "more than 1/2." What should a cancellation remove for
 
 The solution I've come with was Boyer–Moore majority but couldn't be to
 solve the follow ups question the 2. was solved using Misra–Gries
-algorithm which is alsdkfja sdjfasjd kf
+algorithm.
