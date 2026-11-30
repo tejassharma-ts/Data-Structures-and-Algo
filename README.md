@@ -1,0 +1,1 @@
+```The repo I've wanted to create for soo long but couldn't thanks to my lazyness. All the question I will be solving here are not just to "solve" but every problem will teach you something(actually) do this instead of doing nonsensical(sometimes) Q's on leetcode. All this advice I'm giving to myself```
